@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Local database
+*.db
+*.sqlite3
+
+# Generated outputs
+outputs/*.csv
+outputs/*.txt
+
+# IDE
+.vscode/
+.idea/
