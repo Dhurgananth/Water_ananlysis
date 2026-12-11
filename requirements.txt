@@ -1,3 +1,7 @@
-streamlit>=1.35
-pandas>=2.0
-earthengine-api>=0.1.390
+
+streamlit
+pandas
+earthengine-api
+fastapi
+uvicorn
+requests
